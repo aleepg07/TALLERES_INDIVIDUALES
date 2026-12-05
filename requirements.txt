@@ -1,0 +1,8 @@
+streamlit
+pymongo
+dnspython
+pandas
+numpy
+scikit-learn
+joblib
+plotly
